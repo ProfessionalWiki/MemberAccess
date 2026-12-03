@@ -10,6 +10,7 @@
 	"memberaccess-auth-restart-line": "Falsch Adress? $1.",
 	"memberaccess-auth-email-label": "E-Mail-Adress",
 	"memberaccess-auth-email-placeholder": "Gitt Är E-Mail-Adress an",
+	"memberaccess-auth-form-divider": "oder loggt Iech mat engem Passwuert an",
 	"memberaccess-auth-email-invalid": "Gitt eng gülteg E-Mail-Adress an.",
 	"memberaccess-auth-code-label": "Login-Code",
 	"memberaccess-auth-code-missing": "Gitt de Login-Code an, deen Dir per E-Mail geschéckt kritt hutt.",
