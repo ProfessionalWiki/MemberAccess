@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"Brettchenweber",
-			"Kghbln"
+			"Kghbln",
+			"McDutchie"
 		]
 	},
 	"memberaccess-description": "Ermöglicht den Zugang zum Wiki nur für Mitglieder, die sich mit einem per E-Mail zugesandten Einmalcode anmelden und deren E-Mail-Adresse oder Domain auf einer Freigabeliste steht",
@@ -44,7 +45,7 @@
 	"memberaccess-block-reason": "Mitgliedschaft beendet",
 	"memberaccess-unblock-reason": "Mitgliedschaft wieder aufgenommen",
 	"right-memberaccess-manage": "Zulassungs- und Teilnehmerliste für Mitglieder verwalten",
-	"action-memberaccess-manage": "die Zulassungs- und Teilnehmerliste für Mitglieder zu verwalten.",
+	"action-memberaccess-manage": "die Zulassungs- und Teilnehmerliste für Mitglieder zu verwalten",
 	"group-reader": "Leser",
 	"group-reader-member": "Leser{{GENDER:$1||in}}",
 	"grouppage-reader": "{{ns:project}}:Leser"

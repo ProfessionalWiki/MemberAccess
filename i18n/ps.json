@@ -1,0 +1,25 @@
+{
+	"@metadata": {
+		"authors": [
+			"شاه زمان پټان"
+		]
+	},
+	"memberaccess-auth-resend-label": "يو نوی کوډ ورولېږئ",
+	"memberaccess-auth-resend-help": "کوډ لادمخه لېږل شوی کار ودروي.",
+	"memberaccess-auth-resend-line": "هېڅ نه دي راغلي؟ $1.",
+	"memberaccess-auth-restart": "بيا يې پيل کړئ",
+	"memberaccess-auth-restart-line": "ناسمه پته؟ $1.",
+	"memberaccess-auth-email-label": "برېښليک‌پته",
+	"memberaccess-auth-email-help": "هغه پته چې تاسو يې غړي ياست.",
+	"memberaccess-auth-email-placeholder": "برېښليک مو دننه کړئ",
+	"memberaccess-auth-form-divider": "يا پټنوم سره ننوځئ",
+	"memberaccess-auth-email-missing": "د ننوتلو کوډ ترلاسه کولو لپاره خپله برېښليک پته دننه کړئ.",
+	"memberaccess-auth-email-invalid": "يوه باوري برېښليک پته دننه کړئ.",
+	"memberaccess-auth-code-label": "ننوتلو کوډ",
+	"memberaccess-auth-code-help": "شپږ شمېرو ننوت کوډ.",
+	"memberaccess-block-reason": "غړيتوب پای ته ورسېد",
+	"memberaccess-unblock-reason": "غړيتوب بيا پيل شو",
+	"group-reader": "لوستونکي",
+	"group-reader-member": "{{GENDER:$1|لوستونکی}}",
+	"grouppage-reader": "{{ns:project}}:لوستونکي"
+}
