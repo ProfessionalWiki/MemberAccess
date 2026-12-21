@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Micharalo"
+		]
+	},
+	"memberaccess-auth-button-label": "استمر بالبريد الإلكتروني",
+	"memberaccess-auth-resend-label": "أرسل رمز جديد",
+	"memberaccess-auth-restart": "ابدأ من جديد",
+	"memberaccess-auth-email-label": "عنوان البريد الإلكتروني",
+	"memberaccess-auth-email-help": "عنوان البريد الكتروني مُستخدم",
+	"memberaccess-auth-email-placeholder": "إدخال بريدك الإلكتروني",
+	"memberaccess-auth-form-divider": "أو تسجيل الدخول باستخدام كلمة مرور",
+	"memberaccess-auth-email-missing": "أدخل عنوان البريد الإلكتروني للحصول على رمز تسجيل الدخول.",
+	"memberaccess-auth-email-invalid": "أدخل عنوان بريد إلكتروني صحيح.",
+	"memberaccess-auth-code-label": "رمز تسجيل الدخول",
+	"group-reader": "القراء"
+}
