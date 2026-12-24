@@ -359,6 +359,9 @@ mwenv run -- composer preflight
 
 In another MediaWiki installation, run the Composer commands as they are, from the extension directory.
 
+The commands below change the database schema. They run from MediaWiki's directory; in your mwenv wiki, open a shell
+there with `mwenv run -- sh -c 'cd /var/www/html/w && exec bash'`.
+
 After changing a table definition in `sql/*.json`, regenerate the SQL for both database types:
 
 ```shell
