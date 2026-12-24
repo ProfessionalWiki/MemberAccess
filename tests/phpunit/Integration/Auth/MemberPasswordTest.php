@@ -123,6 +123,10 @@ class MemberPasswordTest extends ApiTestCase {
 	 * @return array<mixed>
 	 */
 	private function changePasswordThroughTheApi( User $user ): array {
+		// AuthManager keeps the session it was built with, and since MediaWiki 1.43.15 setting an
+		// account's email address builds it before the account has logged in.
+		$this->getServiceContainer()->resetServiceForTesting( 'AuthManager' );
+
 		[ $tokens ] = $this->doApiRequest( [ 'action' => 'query', 'meta' => 'tokens' ], null, false, $user );
 
 		[ $result ] = $this->doApiRequest( [
