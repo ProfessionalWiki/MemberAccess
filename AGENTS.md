@@ -2,9 +2,9 @@
 
 ## CI checks
 
-Before pushing, run `composer preflight` and fix any failures. It needs MediaWiki's autoloader, so run
-it from a clone inside a MediaWiki installation's `extensions/` directory — see
-[Development](README.md#development).
+Before pushing, run `mwenv run -- composer preflight` and fix any failures. It runs in this checkout's
+own disposable wiki: see [Development](README.md#development) for setting it up. Remove the wiki with
+`mwenv destroy` when you are done.
 
 ## Schema changes
 
